@@ -98,7 +98,7 @@ header { position: fixed; top: 0; right: 17.6vw; z-index: 5; transform: translat
 }
 .portrait img {
   display: block; width: 100%; height: 100%; object-fit: cover; object-position: 51% 50%;
-  filter: brightness(.9) saturate(.97);
+  filter: brightness(.972) saturate(.97);
 }
 .portrait:hover { transform: translate(.4em,-.4em) rotate(2deg) scale(1.06) }
 h1 { font: inherit; position: relative; pointer-events: none }
