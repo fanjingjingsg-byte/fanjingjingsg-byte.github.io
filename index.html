@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FANJINGJING — Front-end Developer & UI Designer</title>
+  <meta name="description" content="Front-end development, interface design, and a collection of visual experiments by FANJINGJING." />
+  <script>
+    try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}
+  </script>
+  <link rel="preload" as="font" href="fonts/plex-regular.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="home">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="tiles" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="rows" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+  </svg>
+  <header>
+    <nav aria-label="Main navigation">
+      <button id="menuBtn" aria-label="Menu" aria-controls="navLinks" aria-expanded="false"><svg class="icon"><use href="#menu"/></svg></button>
+      <div id="navLinks">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#projects">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="hero">
+      <a class="github-link" href="https://github.com/fanjingjingsg-byte" target="_blank" rel="noopener noreferrer" aria-label="FANJINGJING on GitHub (opens in a new tab)">github.com/fanjingjingsg-byte ↗</a>
+      <a href="#about" class="signature" aria-label="About FANJINGJING">
+        <svg viewBox="0 0 182 286" aria-hidden="true">
+          <defs><path id="bend" d="M9 55 H23 A106 106 0 0 1 129 161 V284"/></defs>
+          <text><textPath href="#bend" textLength="292" lengthAdjust="spacingAndGlyphs">FANJINGJING.</textPath></text>
+        </svg>
+      </a>
+      <span class="green-dot" aria-hidden="true"></span>
+      <div class="intro">
+        <div class="portrait">
+          <img src="portrait-framed.jpg" width="1242" height="1242" fetchpriority="high" alt="Smiling at a café in a checked cap">
+        </div>
+        <h1><span>Hey! :)</span>
+          <span>I’m FANJINGJING,</span>
+          <span>a front-end developer</span>
+          <span>&amp; UI designer.</span>
+        </h1>
+      </div>
+      <div class="edges">
+        <a href="#projects" class="work-link">View work ↓</a>
+        <div class="details">
+          <button id="themeBtn" title="Switch theme" aria-label="Switch to dark mode"><span></span></button>
+          <button id="copyEmail" title="Copy email address" aria-label="Copy fanjingjingsg@gmail.com"><span>fanjingjingsg@gmail.com</span></button>
+          <a href="#contact">(get in touch ↗)</a>
+          <span role="status" id="notice"></span>
+        </div>
+      </div>
+    </div>
+
+    <section id="projects">
+      <h2 class="sr-only">Selected work</h2>
+      <div class="views" role="group" aria-label="Portfolio views">
+        <button data-view="work" aria-pressed="false">work</button>
+        <button data-view="play" aria-pressed="true">play</button>
+        <button data-view="bio" aria-pressed="false">about</button>
+      </div>
+      <div class="gallery" role="region" aria-label="Swipe sideways on a trackpad or use the arrow keys. Click a card or press Enter to preview. Press Space to pause or resume.">
+        <div class="deck">
+          <button class="slide" style="--crop:1.344"><img src="gallery/puzzle.jpeg" draggable="false" alt="Puzzle pieces"></button>
+          <button class="slide" style="--crop:1.19"><img src="gallery/growth.jpeg" draggable="false" alt="Growing together"></button>
+          <button class="slide" style="--crop:1.275"><img src="gallery/book-building.jpeg" draggable="false" alt="A building made of pages"></button>
+          <button class="slide" style="--crop:1.286"><img src="gallery/pencil.jpeg" draggable="false" alt="Pencil blocks"></button>
+          <button class="slide" style="--crop:1.28"><img src="gallery/hands.jpeg" draggable="false" alt="Helping hands"></button>
+          <button class="slide" style="--crop:1.26"><img src="gallery/book-steps.jpeg" draggable="false" alt="Steps to a star"></button>
+          <span class="pointer" aria-hidden="true"></span>
+        </div>
+        <div class="ticks" role="group" aria-label="Choose an image"></div>
+        <span class="sr-only" aria-live="polite" id="galleryStatus"></span>
+      </div>
+      <div class="intro-panel" hidden>
+        <p>I’m a <img src="gallery/4.webp" alt=""> <span class="underline">front-end developer</span><br>
+        focused on <span class="circle">craft</span> <img src="gallery/3.webp" alt=""> + <span class="double">simplicity</span> <img src="gallery/2.webp" alt=""></p>
+        <a href="#about">About me <svg class="icon"><use href="#down"/></svg></a>
+      </div>
+      <div class="work-panel" hidden>
+        <div class="heading">
+          <h3>Selected work<sup>03</sup></h3>
+          <div class="layouts" role="group" aria-label="Project layout">
+            <button class="icon-btn" aria-label="Grid view" aria-pressed="true"><svg class="icon"><use href="#tiles"/></svg></button>
+            <button class="icon-btn" aria-label="List view" aria-pressed="false"><svg class="icon"><use href="#rows"/></svg></button>
+          </div>
+        </div>
+      <div class="projects">
+        <article class="card">
+          <div aria-hidden="true" class="cover tasks">
+            <div class="window board">
+              <aside><strong><i>✓</i> Taskly</strong><span>▣　Inbox</span><span>◉　Today</span><span>▦　Upcoming</span><span>⌗　Projects</span></aside>
+              <div class="today">
+                <b>Today <small>+ Add task</small></b>
+                <em>4 tasks</em>
+                <div>Design review</div><div>Build landing page</div><div>Team meeting</div><div>Check project brief</div>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3><button aria-haspopup="dialog">Taskly<svg class="icon"><use href="#diagonal"/></svg></button></h3>
+            <p>A to-do list you can reorder by dragging. Changes sync across devices.</p>
+            <div class="meta"><span>React</span><span>TypeScript</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div aria-hidden="true" class="cover blog">
+            <div class="window journal">
+              <div><strong>Forma.</strong><span>Journal 　 About　 ☰</span></div>
+              <b>Design<br>&amp; Culture</b>
+              <svg viewBox="0 0 100 100"><path fill="currentColor" d="M0 50A50 50 0 0 1 50 0v50A50 50 0 0 1 100 0v50a50 50 0 0 1-50 50V50a50 50 0 0 1-50 50Z"/></svg>
+              <footer>SELECTED STORIES <span>01 — 06</span></footer>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3><button aria-haspopup="dialog">Forma<svg class="icon"><use href="#diagonal"/></svg></button></h3>
+            <p>A personal journal with tags, full-text search and a dark reading mode.</p>
+            <div class="meta"><span>Next.js</span><span>Markdown</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div aria-hidden="true" class="cover chart">
+            <div class="window dashboard">
+              <strong><i></i> Pulse <small>Last 7 days　⌄</small></strong>
+              <em>Total views</em>
+              <b>24,860 <span>↗ 18.2%</span></b>
+              <svg viewBox="0 0 300 90" preserveAspectRatio="none">
+                <path d="M0 20H300M0 50H300M0 80H300" fill="none" stroke="#ffffff20"/>
+                <path d="M0 82C30 79 24 51 61 66S95 32 125 44 153 67 186 48 216 22 240 42 279 26 300 20" fill="none" stroke="#5656ff" stroke-width="3"/>
+                <path d="M0 72C27 71 32 35 60 49S93 21 120 28 161 55 182 32 197 20 208 14 226 11 243 21 278 9 300 4" fill="none" stroke="#c598ff" stroke-width="3"/>
+                <circle cx="208" cy="14" r="5" fill="#a66cff" stroke="white" stroke-width="2"/>
+              </svg>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3><button aria-haspopup="dialog">Pulse<svg class="icon"><use href="#diagonal"/></svg></button></h3>
+            <p>A live dashboard for tracking key metrics and spotting trends.</p>
+            <div class="meta"><span>Vue</span><span>ECharts</span></div>
+          </div>
+        </article>
+      </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="container">
+      <h2>About me</h2>
+      
+      <div class="about-grid">
+        <div>
+          <p>I design interfaces and write the code that brings them to life. I like working out the little details, like how to make a long form feel less daunting.</p>
+          <p>In my spare time, I write, take photos and contribute to open source.</p>
+          <div class="skills">
+            <span class="tag">HTML / CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Python</span>
+            <span class="tag">UI design</span>
+            <span class="tag">Figma</span>
+          </div>
+        </div>
+        <ul class="facts">
+          <li><span>Based in</span><span>China</span></li>
+          <li><span>Role</span><span>Developer</span></li>
+          <li><span>Email</span><span>fanjingjingsg@gmail.com</span></li>
+          <li><span>Status</span><span>Open to work</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="container">
+      <h2>Experience</h2>
+      
+      <div class="timeline">
+        <div class="item">
+          <div class="time">2023 — Present</div>
+          <div><h3>Senior Front-end Engineer</h3>
+            <p>I lead a small team through major releases and work on front-end architecture and performance.</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="time">2020 — 2023</div>
+          <div><h3>Front-end Engineer</h3>
+            <p>I built features for an e-commerce platform and created a shared component library.</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="time">2016 — 2020</div>
+          <div><h3>BSc in Computer Science</h3>
+            <p>I studied software engineering, entered campus competitions and contributed to open source.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <h2>Say hello :)</h2>
+      <p>Have a project in mind? I’d love to hear from you.</p>
+      <a href="mailto:fanjingjingsg@gmail.com" class="btn">fanjingjingsg@gmail.com <svg class="icon"><use href="#diagonal"/></svg></a>
+    </section>
+  </main>
+  <footer class="container">
+    <span>© <span id="year"></span> FANJINGJING</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <dialog aria-labelledby="previewTitle">
+    <div class="heading"><strong>Preview</strong><button class="icon-btn" aria-label="Close"><svg class="icon"><use href="#close"/></svg></button></div>
+    <article></article>
+  </dialog>
+</body>
+</html>
