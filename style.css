@@ -8,7 +8,8 @@
   font-family: Inter; font-weight: 100 900; src: url(fonts/inter.woff2) format('woff2'); font-display: swap;
 }
 :root {
-  --paper: #fbf5e5;
+  --paper: #f9f7f3;
+  --dot: #353029bf;
   --ink: #161510;
   --muted: #565147;
   --accent: #aa476d;
@@ -17,10 +18,13 @@
   --subtle: #73674411;
   --mono: Plex, "Courier New", monospace;
   --sans: Inter, "Helvetica Neue", sans-serif;
-  --sheet: var(--paper) url(paper.svg) repeat;
+  --sheet:
+    radial-gradient(circle at 6.5px 6.5px, var(--dot) .32px, transparent .98px) 0 0 / 14px 14px repeat,
+    var(--paper) url(paper.svg?v=2) repeat;
 }
 [data-theme=dark] {
   --paper: #2c2925;
+  --dot: #fff6df60;
   --ink: #fff6df;
   --muted: #ded4bd;
   --accent: #ffafcd;
