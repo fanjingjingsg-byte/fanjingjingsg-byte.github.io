@@ -9,7 +9,7 @@
 }
 :root {
   --paper: #f9f7f3;
-  --dot: #353029bf;
+  --dot: #353029ac;
   --ink: #161510;
   --muted: #565147;
   --accent: #aa476d;
@@ -24,7 +24,7 @@
 }
 [data-theme=dark] {
   --paper: #2c2925;
-  --dot: #fff6df60;
+  --dot: #fff6df56;
   --ink: #fff6df;
   --muted: #ded4bd;
   --accent: #ffafcd;
